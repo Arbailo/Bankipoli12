@@ -646,6 +646,21 @@
         </div>
     </div>
 
+    <!-- Chemistry 2025-2026 Round 1 Drive Link View -->
+    <div class="container hidden" id="chemistry-2025-round1-view">
+        <div style="grid-column: 1 / -1; text-align: center;">
+            <button class="back-btn" onclick="showGenericRounds('٢٠٢٥ـ٢٠٢٦')">← گەڕانەوە بۆ خولەکان</button>
+        </div>
+
+        <div class="card sub-card" style="text-align: center; grid-column: 1 / -1;">
+            <h3>پرسیار و وەڵامی خولی ١ (٢٠٢٥-٢٠٢٦) - کیمیا</h3>
+            <p>فایلی PDFـی پرسیار و وەڵامی وزاری کیمیا:</p>
+            <div style="margin-top: 30px;">
+                <a href="https://drive.google.com/file/d/1nV21XN5xw91SuAnKTCqgkMNY7Odn5h_F/view?usp=drivesdk" target="_blank" style="background: linear-gradient(45deg, #38bdf8, #818cf8); color: #0f172a; padding: 15px 35px; text-decoration: none; font-weight: bold; border-radius: 30px; display: inline-block; box-shadow: 0 10px 25px rgba(56, 189, 248, 0.4); font-size: 1.1rem;">📂 کردنەوەی فایلی PDF لە درایو</a>
+            </div>
+        </div>
+    </div>
+
     <!-- Math 2025-2026 Round 1 Drive Link View -->
     <div class="container hidden" id="math-2025-round1-view">
         <div style="grid-column: 1 / -1; text-align: center;">
@@ -752,6 +767,7 @@
             document.getElementById('arabic-2025-round2-view').classList.add('hidden');
             document.getElementById('generic-years-view').classList.add('hidden');
             document.getElementById('generic-rounds-view').classList.add('hidden');
+            document.getElementById('chemistry-2025-round1-view').classList.add('hidden');
             document.getElementById('math-2025-round1-view').classList.add('hidden');
             document.getElementById('math-2025-round2-view').classList.add('hidden');
             document.getElementById('english-view').classList.add('hidden');
@@ -867,13 +883,22 @@
             let round1Card = document.getElementById('generic-round1-card');
             let round2Card = document.getElementById('generic-round2-card');
 
-            if (currentSubject === 'بیرکاری' && year === '٢٠٢٥ـ٢٠٢٦') {
+            if (currentSubject === 'کیمیا' && year === '٢٠٢٥ـ٢٠٢٦') {
+                round1Card.setAttribute('onclick', 'showChemistry2025_Round1()');
+                round2Card.setAttribute('onclick', "alert('خولی ٢ - بەردەست نییە')");
+            } else if (currentSubject === 'بیرکاری' && year === '٢٠٢٥ـ٢٠٢٦') {
                 round1Card.setAttribute('onclick', 'showMath2025_Round1()');
                 round2Card.setAttribute('onclick', 'showMath2025_Round2()');
             } else {
                 round1Card.setAttribute('onclick', "alert('خولی ١ - بەردەست نییە')");
                 round2Card.setAttribute('onclick', "alert('خولی ٢ - بەردەست نییە')");
             }
+        }
+
+        function showChemistry2025_Round1() {
+            hideAllViews();
+            document.getElementById('chemistry-2025-round1-view').classList.remove('hidden');
+            document.getElementById('page-subtitle').innerText = 'پرسیاری وزاری کیمیا - ساڵی ٢٠٢٥ـ٢٠٢٦ - خولی ١';
         }
 
         function showMath2025_Round1() {
