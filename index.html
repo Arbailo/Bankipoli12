@@ -113,6 +113,92 @@
             background: linear-gradient(45deg, #7dd3fc, #a5b4fc);
         }
 
+        /* Rotating Rainbow LED Telegram Button at Bottom */
+        @property --led-angle {
+            syntax: "<angle>";
+            initial-value: 0deg;
+            inherits: false;
+        }
+
+        .telegram-wrapper {
+            margin-top: 30px;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 10;
+        }
+
+        .telegram-led-btn {
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 14px 34px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #ffffff;
+            text-decoration: none;
+            background: #0f172a;
+            border-radius: 999px;
+            z-index: 1;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .telegram-led-btn::before {
+            content: "";
+            position: absolute;
+            inset: -3.5px;
+            border-radius: 999px;
+            background: conic-gradient(
+                from var(--led-angle),
+                #ff0055,
+                #ff7700,
+                #ffee00,
+                #00ff88,
+                #00c3ff,
+                #8a2be2,
+                #ff0055
+            );
+            z-index: -2;
+            animation: spin-led 3.2s linear infinite;
+        }
+
+        .telegram-led-btn::after {
+            content: "";
+            position: absolute;
+            inset: -6px;
+            border-radius: 999px;
+            background: conic-gradient(
+                from var(--led-angle),
+                #ff0055,
+                #ff7700,
+                #ffee00,
+                #00ff88,
+                #00c3ff,
+                #8a2be2,
+                #ff0055
+            );
+            filter: blur(12px);
+            opacity: 0.75;
+            z-index: -3;
+            animation: spin-led 3.2s linear infinite;
+        }
+
+        .telegram-led-btn:hover {
+            transform: scale(1.06);
+        }
+
+        @keyframes spin-led {
+            0% {
+                --led-angle: 0deg;
+            }
+            100% {
+                --led-angle: 360deg;
+            }
+        }
+
         .hidden {
             display: none !important;
         }
@@ -646,6 +732,36 @@
         </div>
     </div>
 
+    <!-- English 2025-2026 Round 1 Drive Link View -->
+    <div class="container hidden" id="english-2025-round1-view">
+        <div style="grid-column: 1 / -1; text-align: center;">
+            <button class="back-btn" onclick="showGenericRounds('٢٠٢٥ـ٢٠٢٦')">← گەڕانەوە بۆ خولەکان</button>
+        </div>
+
+        <div class="card sub-card" style="text-align: center; grid-column: 1 / -1;">
+            <h3>پرسیار و وەڵامی خولی ١ (٢٠٢٥-٢٠٢٦) - ئینگلیزی</h3>
+            <p>فایلی PDFـی پرسیار و وەڵامی وزاری ئینگلیزی:</p>
+            <div style="margin-top: 30px;">
+                <a href="https://drive.google.com/file/d/189aeK-aG7vyYJcHa_4XEl3cHTHvnBJdp/view?usp=drivesdk" target="_blank" style="background: linear-gradient(45deg, #38bdf8, #818cf8); color: #0f172a; padding: 15px 35px; text-decoration: none; font-weight: bold; border-radius: 30px; display: inline-block; box-shadow: 0 10px 25px rgba(56, 189, 248, 0.4); font-size: 1.1rem;">📂 کردنەوەی فایلی PDF لە درایو</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- English 2025-2026 Round 2 Drive Link View -->
+    <div class="container hidden" id="english-2025-round2-view">
+        <div style="grid-column: 1 / -1; text-align: center;">
+            <button class="back-btn" onclick="showGenericRounds('٢٠٢٥ـ٢٠٢٦')">← گەڕانەوە بۆ خولەکان</button>
+        </div>
+
+        <div class="card sub-card" style="text-align: center; grid-column: 1 / -1;">
+            <h3>پرسیار و وەڵامی خولی ٢ (٢٠٢٥-٢٠٢٦) - ئینگلیزی</h3>
+            <p>فایلی PDFـی پرسیار و وەڵامی وزاری ئینگلیزی:</p>
+            <div style="margin-top: 30px;">
+                <a href="https://drive.google.com/file/d/1GfD5ixzWIZfxUABUBIRPI8MqyitE_A3q/view?usp=drivesdk" target="_blank" style="background: linear-gradient(45deg, #38bdf8, #818cf8); color: #0f172a; padding: 15px 35px; text-decoration: none; font-weight: bold; border-radius: 30px; display: inline-block; box-shadow: 0 10px 25px rgba(56, 189, 248, 0.4); font-size: 1.1rem;">📂 کردنەوەی فایلی PDF لە درایو</a>
+            </div>
+        </div>
+    </div>
+
     <!-- Biology 2025-2026 Round 1 Drive Link View -->
     <div class="container hidden" id="biology-2025-round1-view">
         <div style="grid-column: 1 / -1; text-align: center;">
@@ -848,6 +964,12 @@
         </div>
     </div>
 
+    <div class="telegram-wrapper">
+        <a href="https://t.me/poli12chat" target="_blank" class="telegram-led-btn">
+            <span>گروپی تێلێگرام</span>
+        </a>
+    </div>
+
     <footer>
         <p>&copy; ٢٠٢٦ بانکی پۆلی ١٢ - هەموو مافێک پارێزراوە</p>
     </footer>
@@ -872,6 +994,8 @@
             document.getElementById('arabic-2025-round2-view').classList.add('hidden');
             document.getElementById('generic-years-view').classList.add('hidden');
             document.getElementById('generic-rounds-view').classList.add('hidden');
+            document.getElementById('english-2025-round1-view').classList.add('hidden');
+            document.getElementById('english-2025-round2-view').classList.add('hidden');
             document.getElementById('biology-2025-round1-view').classList.add('hidden');
             document.getElementById('biology-2025-round2-view').classList.add('hidden');
             document.getElementById('kurdish-2025-round1-view').classList.add('hidden');
@@ -995,7 +1119,10 @@
             let round1Card = document.getElementById('generic-round1-card');
             let round2Card = document.getElementById('generic-round2-card');
 
-            if (currentSubject === 'زیندەزانی' && year === '٢٠٢٥ـ٢٠٢٦') {
+            if (currentSubject === 'ئینگلیزی' && year === '٢٠٢٥ـ٢٠٢٦') {
+                round1Card.setAttribute('onclick', 'showEnglish2025_Round1()');
+                round2Card.setAttribute('onclick', 'showEnglish2025_Round2()');
+            } else if (currentSubject === 'زیندەزانی' && year === '٢٠٢٥ـ٢٠٢٦') {
                 round1Card.setAttribute('onclick', 'showBiology2025_Round1()');
                 round2Card.setAttribute('onclick', 'showBiology2025_Round2()');
             } else if (currentSubject === 'کوردی' && year === '٢٠٢٥ـ٢٠٢٦') {
@@ -1014,6 +1141,18 @@
                 round1Card.setAttribute('onclick', "alert('خولی ١ - بەردەست نییە')");
                 round2Card.setAttribute('onclick', "alert('خولی ٢ - بەردەست نییە')");
             }
+        }
+
+        function showEnglish2025_Round1() {
+            hideAllViews();
+            document.getElementById('english-2025-round1-view').classList.remove('hidden');
+            document.getElementById('page-subtitle').innerText = 'پرسیاری وزاری ئینگلیزی - ساڵی ٢٠٢٥ـ٢٠٢٦ - خولی ١';
+        }
+
+        function showEnglish2025_Round2() {
+            hideAllViews();
+            document.getElementById('english-2025-round2-view').classList.remove('hidden');
+            document.getElementById('page-subtitle').innerText = 'پرسیاری وزاری ئینگلیزی - ساڵی ٢٠٢٥ـ٢٠٢٦ - خولی ٢';
         }
 
         function showBiology2025_Round1() {
