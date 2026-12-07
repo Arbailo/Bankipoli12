@@ -1,19 +1,9 @@
 <!DOCTYPE html>
 <html lang="ku" dir="rtl">
 <head>
-    <title>Banki Poli 12 | بانکی پۆلی ١٢</title>
-
-<meta name="description" content="بانکی پۆلی ١٢ - وانە، PDF، بانکی پرسیار، تاقیکردنەوە و سەرچاوەکانی خوێندکارانی پۆلی ١٢.">
-
-<meta name="keywords" content="Banki Poli 12, بانکی پۆلی ١٢, پۆلی ١٢, PDF, وانە, پرسیار">
-
-<meta name="robots" content="index, follow">
-
-<link rel="canonical" href="https://arbailo.github.io/Bankipoli12/">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="favicon.png">
-    <link rel="icon" type="image/png" href="20261009_174810.png">
+    <title>بانکی پۆلی ١٢</title>
     <style>
         * {
             box-sizing: border-box;
@@ -134,18 +124,9 @@
             text-align: center;
         }
     </style>
-    <meta name="google-site-verification" content="yN0ctB0A5ea-FyoH6EUHpxOQ7Kf4Dh2fjHSjXc75ULo" />
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Banki Poli 12 | بانکی پۆلی ١٢</title>
-    <meta name="description" content="بانکی پۆلی ١٢ - بەزووترین کات هەمووی بەردەست دەبێت.">
-    <link rel="icon" type="image/png" href="favicon.png">
 </head>
 <body>
-<div style="text-align: center; margin: 20px;">
-    <img src="20261009_174810.png" alt="بانکی پۆلی ١٢" style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover; box-shadow: 0 4px 15px rgba(0,0,0,0.5);">
-</div>
+
     <header>
         <h1>بانکی پۆلی ١٢</h1>
         <p class="subtitle" id="page-subtitle">سەکۆی سەرەکی پرسیار، ڕاهێنان و مۆدێلی تاقیکردنەوەکان</p>
@@ -217,7 +198,7 @@
             <button class="back-btn" onclick="showSubjects()">← گەڕانەوە بۆ لیستی ماددەکان</button>
         </div>
 
-        <div class="card sub-card" onclick="alert('پرسیاری وزاری گشتی کیمیا')">
+        <div class="card sub-card" onclick="showGenericYearsSections('کیمیا')">
             <h3>پرسیاری وزاری</h3>
             <p>٢٠١٩ تا ٢٠٢٦</p>
         </div>
@@ -269,7 +250,7 @@
             <button class="back-btn" onclick="showSubjects()">← گەڕانەوە بۆ لیستی ماددەکان</button>
         </div>
 
-        <div class="card sub-card" onclick="alert('پرسیاری وزاری گشتی فیزیا')">
+        <div class="card sub-card" onclick="showGenericYearsSections('فیزیا')">
             <h3>پرسیاری وزاری</h3>
             <p>٢٠١٩ تا ٢٠٢٦</p>
         </div>
@@ -316,7 +297,7 @@
             <button class="back-btn" onclick="showSubjects()">← گەڕانەوە بۆ لیستی ماددەکان</button>
         </div>
 
-        <div class="card sub-card" onclick="alert('پرسیاری وزاری گشتی زیندەزانی')">
+        <div class="card sub-card" onclick="showGenericYearsSections('زیندەزانی')">
             <h3>پرسیاری وزاری</h3>
             <p>٢٠١٩ تا ٢٠٢٦</p>
         </div>
@@ -368,7 +349,7 @@
             <button class="back-btn" onclick="showSubjects()">← گەڕانەوە بۆ لیستی ماددەکان</button>
         </div>
 
-        <div class="card sub-card" onclick="alert('پرسیاری وزاری گشتی بیرکاری')">
+        <div class="card sub-card" onclick="showGenericYearsSections('بیرکاری')">
             <h3>پرسیاری وزاری</h3>
             <p>٢٠١٩ تا ٢٠٢٦</p>
         </div>
@@ -405,14 +386,14 @@
             <button class="back-btn" onclick="showSubjects()">← گەڕانەوە بۆ لیستی ماددەکان</button>
         </div>
 
-        <div class="card sub-card" onclick="alert('پرسیاری وزاری گشتی کوردی')">
+        <div class="card sub-card" onclick="showGenericYearsSections('کوردی')">
             <h3>پرسیاری وزاری</h3>
             <p>٢٠١٩ تا ٢٠٢٦</p>
         </div>
 
         <div class="card sub-card" onclick="alert('بەشی ڕێزمان - زمانی کوردی پۆلی ١٢')">
             <h3>ڕێزمان</h3>
-            <p>قاعیدە، ڕستەسازی و ڕاهێنانەکانی ڕێزمانی کوردی.</p>
+            <p></p>
         </div>
 
         <div class="card sub-card" onclick="showLiteratureSections()">
@@ -422,22 +403,22 @@
 
         <div class="card sub-card" onclick="alert('بەشی ڕەخنە - زمانی کوردی پۆلی ١٢')">
             <h3>ڕەخنە</h3>
-            <p>بابەت و پرسیارەکانی بەشی ڕەخنەی ئەدەبی.</p>
+            <p></p>
         </div>
 
         <div class="card sub-card" onclick="alert('بەشی وتار و پەخشان - زمانی کوردی پۆلی ١٢')">
             <h3>وتار و پەخشان</h3>
-            <p>سەرجەم وتار و پەخشانی کوردی پۆلی ١٢.</p>
+            <p></p>
         </div>
 
         <div class="card sub-card" onclick="alert('بەشی چیڕۆک - زمانی کوردی پۆلی ١٢')">
             <h3>چیڕۆک</h3>
-            <p>کورتەچیڕۆک و شیکردنەوەی چیڕۆکەکان.</p>
+            <p></p>
         </div>
 
         <div class="card sub-card" onclick="alert('بەشی ڕەوانبێژی - زمانی کوردی پۆلی ١٢')">
             <h3>ڕەوانبێژی</h3>
-            <p>هونەرەکانی ڕەوانبێژی و جوانییەکانی زمان.</p>
+            <p></p>
         </div>
     </div>
 
@@ -500,38 +481,38 @@
         </div>
     </div>
 
-    <!-- Arabic Years View (پرسیاری وزاری عەرەبی بەپێی ساڵەکان) -->
+    <!-- Arabic Years View -->
     <div class="container hidden" id="arabic-years-view">
         <div style="grid-column: 1 / -1; text-align: center;">
             <button class="back-btn" onclick="showArabicSections()">← گەڕانەوە بۆ بەشی عەرەبی</button>
         </div>
 
-        <div class="card sub-card" onclick="alert('پرسیار و وەڵامی ساڵی ٢٠١٩ـ٢٠٢٠ بەردەست نییە')">
+        <div class="card sub-card" onclick="showArabicOldRounds('٢٠١٩ـ٢٠٢٠')">
             <h3>٢٠١٩ـ٢٠٢٠</h3>
             <p>پرسیارە وزارەتییەکانی ساڵی خوێندنی ٢٠١٩ـ٢٠٢٠.</p>
         </div>
 
-        <div class="card sub-card" onclick="alert('پرسیار و وەڵامی ساڵی ٢٠٢٠ـ٢٠٢١ بەردەست نییە')">
+        <div class="card sub-card" onclick="showArabicOldRounds('٢٠٢٠ـ٢٠٢١')">
             <h3>٢٠٢٠ـ٢٠٢١</h3>
             <p>پرسیارە وزارەتییەکانی ساڵی خوێندنی ٢٠٢٠ـ٢٠٢١.</p>
         </div>
 
-        <div class="card sub-card" onclick="alert('پرسیار و وەڵامی ساڵی ٢٠٢١ـ٢٠٢٢ بەردەست نییە')">
+        <div class="card sub-card" onclick="showArabicOldRounds('٢٠٢١ـ٢٠٢٢')">
             <h3>٢٠٢١ـ٢٠٢٢</h3>
             <p>پرسیارە وزارەتییەکانی ساڵی خوێندنی ٢٠٢١ـ٢٠٢٢.</p>
         </div>
 
-        <div class="card sub-card" onclick="alert('پرسیار و وەڵامی ساڵی ٢٠٢٢ـ٢٠٢٣ بەردەست نییە')">
+        <div class="card sub-card" onclick="showArabicOldRounds('٢٠٢٢ـ٢٠٢٣')">
             <h3>٢٠٢٢ـ٢٠٢٣</h3>
             <p>پرسیارە وزارەتییەکانی ساڵی خوێندنی ٢٠٢٢ـ٢٠٢٣.</p>
         </div>
 
-        <div class="card sub-card" onclick="alert('پرسیار و وەڵامی ساڵی ٢٠٢٣ـ٢٠٢٤ بەردەست نییە')">
+        <div class="card sub-card" onclick="showArabicOldRounds('٢٠٢٣ـ٢٠٢٤')">
             <h3>٢٠٢٣ـ٢٠٢٤</h3>
             <p>پرسیارە وزارەتییەکانی ساڵی خوێندنی ٢٠٢٣ـ٢٠٢٤.</p>
         </div>
 
-        <div class="card sub-card" onclick="alert('پرسیار و وەڵامی ساڵی ٢٠٢٤ـ٢٠٢٥ بەردەست نییە')">
+        <div class="card sub-card" onclick="showArabicOldRounds('٢٠٢٤ـ٢٠٢٥')">
             <h3>٢٠٢٤ـ٢٠٢٥</h3>
             <p>پرسیارە وزارەتییەکانی ساڵی خوێندنی ٢٠٢٤ـ٢٠٢٥.</p>
         </div>
@@ -542,7 +523,24 @@
         </div>
     </div>
 
-    <!-- Arabic Rounds View (خولی ١، خولی ٢) -->
+    <!-- Arabic Old Years Rounds View -->
+    <div class="container hidden" id="arabic-old-rounds-view">
+        <div style="grid-column: 1 / -1; text-align: center;">
+            <button class="back-btn" onclick="showArabicYearsSections()">← گەڕانەوە بۆ ساڵەکان</button>
+        </div>
+
+        <div class="card sub-card" onclick="alert('خولی ١ - عەرەبی')">
+            <h3>خولی ١</h3>
+            <p>پرسیار و وەڵامی خولی یەکەمی وزاری.</p>
+        </div>
+
+        <div class="card sub-card" onclick="alert('خولی ٢ - عەرەبی')">
+            <h3>خولی ٢</h3>
+            <p>پرسیار و وەڵامی خولی دووەمی وزاری.</p>
+        </div>
+    </div>
+
+    <!-- Arabic Rounds View -->
     <div class="container hidden" id="arabic-rounds-view">
         <div style="grid-column: 1 / -1; text-align: center;">
             <button class="back-btn" onclick="showArabicYearsSections()">← گەڕانەوە بۆ ساڵەکان</button>
@@ -565,7 +563,6 @@
             <button class="back-btn" onclick="showArabicRounds()">← گەڕانەوە بۆ خولەکان</button>
         </div>
 
-        <!-- PDF Link Card -->
         <div class="card sub-card" style="text-align: center; grid-column: 1 / -1;">
             <h3>پرسیار و وەڵامی خولی ١ (٢٠٢٥-٢٠٢٦)</h3>
             <p>فایلی PDFـی پرسیار و وەڵامی وزاری عەرەبی:</p>
@@ -581,12 +578,100 @@
             <button class="back-btn" onclick="showArabicRounds()">← گەڕانەوە بۆ خولەکان</button>
         </div>
 
-        <!-- PDF Link Card -->
         <div class="card sub-card" style="text-align: center; grid-column: 1 / -1;">
             <h3>پرسیار و وەڵامی خولی ٢ (٢٠٢٥-٢٠٢٦)</h3>
             <p>فایلی PDFـی پرسیار و وەڵامی وزاری عەرەبی:</p>
             <div style="margin-top: 30px;">
                 <a href="https://drive.google.com/file/d/1W8kVtWEzF_vjoXCtTBauu1_LNuHKAlST/view?usp=drivesdk" target="_blank" style="background: linear-gradient(45deg, #38bdf8, #818cf8); color: #0f172a; padding: 15px 35px; text-decoration: none; font-weight: bold; border-radius: 30px; display: inline-block; box-shadow: 0 10px 25px rgba(56, 189, 248, 0.4); font-size: 1.1rem;">📂 کردنەوەی فایلی PDF لە درایو</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Generic Years View for other subjects -->
+    <div class="container hidden" id="generic-years-view">
+        <div style="grid-column: 1 / -1; text-align: center;">
+            <button class="back-btn" id="generic-years-back-btn" onclick="showSubjects()">← گەڕانەوە</button>
+        </div>
+
+        <div class="card sub-card" onclick="showGenericRounds('٢٠١٩ـ٢٠٢٠')">
+            <h3>٢٠١٩ـ٢٠٢٠</h3>
+            <p>پرسیارە وزارەتییەکانی ساڵی خوێندنی ٢٠١٩ـ٢٠٢٠.</p>
+        </div>
+
+        <div class="card sub-card" onclick="showGenericRounds('٢٠٢٠ـ٢٠٢١')">
+            <h3>٢٠٢٠ـ٢٠٢١</h3>
+            <p>پرسیارە وزارەتییەکانی ساڵی خوێندنی ٢٠٢٠ـ٢٠٢١.</p>
+        </div>
+
+        <div class="card sub-card" onclick="showGenericRounds('٢٠٢١ـ٢٠٢٢')">
+            <h3>٢٠٢١ـ٢٠٢٢</h3>
+            <p>پرسیارە وزارەتییەکانی ساڵی خوێندنی ٢٠٢١ـ٢٠٢٢.</p>
+        </div>
+
+        <div class="card sub-card" onclick="showGenericRounds('٢٠٢٢ـ٢٠٢٣')">
+            <h3>٢٠٢٢ـ٢٠٢٣</h3>
+            <p>پرسیارە وزارەتییەکانی ساڵی خوێندنی ٢٠٢٢ـ٢٠٢٣.</p>
+        </div>
+
+        <div class="card sub-card" onclick="showGenericRounds('٢٠٢٣ـ٢٠٢٤')">
+            <h3>٢٠٢٣ـ٢٠٢٤</h3>
+            <p>پرسیارە وزارەتییەکانی ساڵی خوێندنی ٢٠٢٣ـ٢٠٢٤.</p>
+        </div>
+
+        <div class="card sub-card" onclick="showGenericRounds('٢٠٢٤ـ٢٠٢٥')">
+            <h3>٢٠٢٤ـ٢٠٢٥</h3>
+            <p>پرسیارە وزارەتییەکانی ساڵی خوێندنی ٢٠٢٤ـ٢٠٢٥.</p>
+        </div>
+
+        <div class="card sub-card" onclick="showGenericRounds('٢٠٢٥ـ٢٠٢٦')">
+            <h3>٢٠٢٥ـ٢٠٢٦</h3>
+            <p>پرسیارە وزارەتییەکانی ساڵی خوێندنی ٢٠٢٥ـ٢٠٢٦.</p>
+        </div>
+    </div>
+
+    <!-- Generic Rounds View for other subjects -->
+    <div class="container hidden" id="generic-rounds-view">
+        <div style="grid-column: 1 / -1; text-align: center;">
+            <button class="back-btn" id="generic-rounds-back-btn" onclick="showGenericYearsSections()">← گەڕانەوە بۆ ساڵەکان</button>
+        </div>
+
+        <div class="card sub-card" id="generic-round1-card" onclick="alert('خولی ١ - بەردەست نییە')">
+            <h3>خولی ١</h3>
+            <p>پرسیار و وەڵامی خولی یەکەمی وزاری.</p>
+        </div>
+
+        <div class="card sub-card" id="generic-round2-card" onclick="alert('خولی ٢ - بەردەست نییە')">
+            <h3>خولی ٢</h3>
+            <p>پرسیار و وەڵامی خولی دووەمی وزاری.</p>
+        </div>
+    </div>
+
+    <!-- Math 2025-2026 Round 1 Drive Link View -->
+    <div class="container hidden" id="math-2025-round1-view">
+        <div style="grid-column: 1 / -1; text-align: center;">
+            <button class="back-btn" onclick="showGenericRounds('٢٠٢٥ـ٢٠٢٦')">← گەڕانەوە بۆ خولەکان</button>
+        </div>
+
+        <div class="card sub-card" style="text-align: center; grid-column: 1 / -1;">
+            <h3>پرسیار و وەڵامی خولی ١ (٢٠٢٥-٢٠٢٦) - بیرکاری</h3>
+            <p>فایلی PDFـی پرسیار و وەڵامی وزاری بیرکاری:</p>
+            <div style="margin-top: 30px;">
+                <a href="https://drive.google.com/file/d/1tJ7U-KYqLL9J1Opu4f-lJPMTkPz9xmM6/view?usp=drivesdk" target="_blank" style="background: linear-gradient(45deg, #38bdf8, #818cf8); color: #0f172a; padding: 15px 35px; text-decoration: none; font-weight: bold; border-radius: 30px; display: inline-block; box-shadow: 0 10px 25px rgba(56, 189, 248, 0.4); font-size: 1.1rem;">📂 کردنەوەی فایلی PDF لە درایو</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Math 2025-2026 Round 2 Drive Link View -->
+    <div class="container hidden" id="math-2025-round2-view">
+        <div style="grid-column: 1 / -1; text-align: center;">
+            <button class="back-btn" onclick="showGenericRounds('٢٠٢٥ـ٢٠٢٦')">← گەڕانەوە بۆ خولەکان</button>
+        </div>
+
+        <div class="card sub-card" style="text-align: center; grid-column: 1 / -1;">
+            <h3>پرسیار و وەڵامی خولی ٢ (٢٠٢٥-٢٠٢٦) - بیرکاری</h3>
+            <p>فایلی PDFـی پرسیار و وەڵامی وزاری بیرکاری:</p>
+            <div style="margin-top: 30px;">
+                <a href="https://drive.google.com/file/d/1Q0Opd_WPCJqKB0iID-Qk69sHI_Fns4i0/view?usp=drivesdk" target="_blank" style="background: linear-gradient(45deg, #38bdf8, #818cf8); color: #0f172a; padding: 15px 35px; text-decoration: none; font-weight: bold; border-radius: 30px; display: inline-block; box-shadow: 0 10px 25px rgba(56, 189, 248, 0.4); font-size: 1.1rem;">📂 کردنەوەی فایلی PDF لە درایو</a>
             </div>
         </div>
     </div>
@@ -597,7 +682,7 @@
             <button class="back-btn" onclick="showSubjects()">← گەڕانەوە بۆ لیستی ماددەکان</button>
         </div>
 
-        <div class="card sub-card" onclick="alert('پرسیاری وزاری گشتی ئینگلیزی')">
+        <div class="card sub-card" onclick="showGenericYearsSections('ئینگلیزی')">
             <h3>پرسیاری وزاری</h3>
             <p>٢٠١٩ تا ٢٠٢٦</p>
         </div>
@@ -642,63 +727,14 @@
             <p>Grammar, Vocabulary, and Exercises for Unit 6.</p>
         </div>
     </div>
-<!-- بەشی گرووپی تێلیگرام بە دیزاینی مۆدێرن -->
-<section id="about-us" style="background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; padding: 25px; margin: 30px auto; max-width: 90%; text-align: center; box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);">
-    
-    <style>
-        @keyframes rotateLed {
-            0% { transform: rotate(0deg); }
-            100% { transform: rotate(360deg); }
-        }
-        .led-btn-wrapper {
-            position: relative;
-            display: inline-block;
-            padding: 2px;
-            border-radius: 30px;
-            overflow: hidden;
-        }
-        .led-btn-wrapper::before {
-            content: '';
-            position: absolute;
-            top: -50%;
-            left: -50%;
-            width: 200%;
-            height: 200%;
-            background: conic-gradient(#00f2fe, #4facfe, #00c6ff, #0072ff, #00f2fe);
-            animation: rotateLed 3s linear infinite;
-        }
-        .led-btn {
-            position: relative;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            background: #0f172a;
-            color: #ffffff;
-            padding: 12px 26px;
-            text-decoration: none;
-            border-radius: 28px;
-            font-weight: bold;
-            font-size: 0.95rem;
-            z-index: 1;
-        }
-    </style>
 
-    <div style="padding: 5px 0;">
-        <h3 style="color: #38bdf8; font-size: 1.2rem; margin-bottom: 15px;">گرووپی تێلیگرام</h3>
-        
-        <div class="led-btn-wrapper">
-            <a href="https://t.me/poli12chat" target="_blank" class="led-btn">
-                📱 کەناڵی تێلیگرام
-            </a>
-        </div>
-    </div>
-</section>
     <footer>
         <p>&copy; ٢٠٢٦ بانکی پۆلی ١٢ - هەموو مافێک پارێزراوە</p>
     </footer>
 
     <script>
+        let currentSubject = '';
+
         function hideAllViews() {
             document.getElementById('home-view').classList.add('hidden');
             document.getElementById('subjects-view').classList.add('hidden');
@@ -710,9 +746,14 @@
             document.getElementById('literature-view').classList.add('hidden');
             document.getElementById('arabic-view').classList.add('hidden');
             document.getElementById('arabic-years-view').classList.add('hidden');
+            document.getElementById('arabic-old-rounds-view').classList.add('hidden');
             document.getElementById('arabic-rounds-view').classList.add('hidden');
             document.getElementById('arabic-2025-round1-view').classList.add('hidden');
             document.getElementById('arabic-2025-round2-view').classList.add('hidden');
+            document.getElementById('generic-years-view').classList.add('hidden');
+            document.getElementById('generic-rounds-view').classList.add('hidden');
+            document.getElementById('math-2025-round1-view').classList.add('hidden');
+            document.getElementById('math-2025-round2-view').classList.add('hidden');
             document.getElementById('english-view').classList.add('hidden');
         }
 
@@ -776,6 +817,12 @@
             document.getElementById('page-subtitle').innerText = 'پرسیاری وزاری عەرەبی (ساڵەکان) - پۆلی ١٢';
         }
 
+        function showArabicOldRounds(year) {
+            hideAllViews();
+            document.getElementById('arabic-old-rounds-view').classList.remove('hidden');
+            document.getElementById('page-subtitle').innerText = 'پرسیاری وزاری عەرەبی - ساڵی ' + year;
+        }
+
         function showArabicRounds() {
             hideAllViews();
             document.getElementById('arabic-rounds-view').classList.remove('hidden');
@@ -794,105 +841,59 @@
             document.getElementById('page-subtitle').innerText = 'پرسیاری وزاری عەرەبی - ساڵی ٢٠٢٥ـ٢٠٢٦ - خولی ٢';
         }
 
+        function showGenericYearsSections(subjectName) {
+            currentSubject = subjectName;
+            hideAllViews();
+            document.getElementById('generic-years-view').classList.remove('hidden');
+            document.getElementById('page-subtitle').innerText = 'پرسیاری وزاری ' + subjectName + ' (ساڵەکان) - پۆلی ١٢';
+            
+            let backFunc = "showSubjects();";
+            if (subjectName === 'کیمیا') backFunc = "showChemistrySections();";
+            else if (subjectName === 'فیزیا') backFunc = "showPhysicsSections();";
+            else if (subjectName === 'زیندەزانی') backFunc = "showBiologySections();";
+            else if (subjectName === 'بیرکاری') backFunc = "showMathSections();";
+            else if (subjectName === 'کوردی') backFunc = "showKurdishSections();";
+            else if (subjectName === 'ئینگلیزی') backFunc = "showEnglishSections();";
+            
+            document.getElementById('generic-years-back-btn').setAttribute('onclick', backFunc);
+        }
+
+        function showGenericRounds(year) {
+            hideAllViews();
+            document.getElementById('generic-rounds-view').classList.remove('hidden');
+            document.getElementById('page-subtitle').innerText = 'پرسیاری وزاری ' + currentSubject + ' - ساڵی ' + year;
+            document.getElementById('generic-rounds-back-btn').setAttribute('onclick', "showGenericYearsSections('" + currentSubject + "')");
+
+            let round1Card = document.getElementById('generic-round1-card');
+            let round2Card = document.getElementById('generic-round2-card');
+
+            if (currentSubject === 'بیرکاری' && year === '٢٠٢٥ـ٢٠٢٦') {
+                round1Card.setAttribute('onclick', 'showMath2025_Round1()');
+                round2Card.setAttribute('onclick', 'showMath2025_Round2()');
+            } else {
+                round1Card.setAttribute('onclick', "alert('خولی ١ - بەردەست نییە')");
+                round2Card.setAttribute('onclick', "alert('خولی ٢ - بەردەست نییە')");
+            }
+        }
+
+        function showMath2025_Round1() {
+            hideAllViews();
+            document.getElementById('math-2025-round1-view').classList.remove('hidden');
+            document.getElementById('page-subtitle').innerText = 'پرسیاری وزاری بیرکاری - ساڵی ٢٠٢٥ـ٢٠٢٦ - خولی ١';
+        }
+
+        function showMath2025_Round2() {
+            hideAllViews();
+            document.getElementById('math-2025-round2-view').classList.remove('hidden');
+            document.getElementById('page-subtitle').innerText = 'پرسیاری وزاری بیرکاری - ساڵی ٢٠٢٥ـ٢٠٢٦ - خولی ٢';
+        }
+
         function showEnglishSections() {
             hideAllViews();
             document.getElementById('english-view').classList.remove('hidden');
             document.getElementById('page-subtitle').innerText = 'بەشەکانی ئینگلیزی - پۆلی ١٢';
         }
     </script>
-<!-- AI Assistant Widget for BankiPoli12 -->
-<div id="ai-widget-container">
-  <button id="ai-toggle-btn" onclick="toggleAIChat()" style="position: fixed; bottom: 20px; right: 20px; background-color: #007bff; color: white; border: none; border-radius: 50%; width: 60px; height: 60px; font-size: 28px; cursor: pointer; box-shadow: 0 4px 10px rgba(0,0,0,0.3); z-index: 9999; display: flex; align-items: center; justify-content: center;">
-    🤖
-  </button>
 
-  <div id="ai-chat-box" style="display: none; position: fixed; bottom: 90px; right: 20px; width: 330px; height: 430px; background-color: #ffffff; border-radius: 12px; box-shadow: 0 5px 20px rgba(0,0,0,0.25); z-index: 9999; flex-direction: column; overflow: hidden; font-family: sans-serif; direction: rtl;">
-    <div style="background-color: #007bff; color: white; padding: 12px 16px; font-weight: bold; display: flex; justify-content: space-between; align-items: center;">
-      <span>ژیریی دەستکردی بانکی پۆلی ١٢</span>
-      <button onclick="toggleAIChat()" style="background: none; border: none; color: white; font-size: 18px; cursor: pointer;">✕</button>
-    </div>
-
-    <div id="ai-messages" style="flex: 1; padding: 12px; overflow-y: auto; background-color: #f8f9fa; font-size: 14px; display: flex; flex-direction: column; gap: 8px;">
-      <div style="background: #e9ecef; color: #333; padding: 8px 12px; border-radius: 10px; max-width: 85%; align-self: flex-start;">
-        سڵاو! من یاریدەدەری ژیریی دەستکردی **بانکی پۆلی ١٢**م. چۆن دەتوانم هاوکاریت بکەم؟
-      </div>
-    </div>
-
-    <div style="padding: 10px; background: white; border-top: 1px solid #ddd; display: flex; gap: 6px;">
-      <input type="text" id="ai-user-input" placeholder="پرسیارەکەت بنووسە..." style="flex: 1; padding: 8px 12px; border: 1px solid #ccc; border-radius: 20px; outline: none; font-size: 13px;" onkeypress="if(event.key==='Enter') sendAIMessage()" />
-      <button onclick="sendAIMessage()" style="background: #007bff; color: white; border: none; padding: 8px 14px; border-radius: 20px; cursor: pointer; font-size: 13px;">ناردن</button>
-    </div>
-  </div>
-</div>
-
-<script>
-  const GEMINI_API_KEY = "https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent";
-
-  function toggleAIChat() {
-    const chatBox = document.getElementById('ai-chat-box');
-    if (chatBox.style.display === 'none' || chatBox.style.display === '') {
-      chatBox.style.display = 'flex';
-    } else {
-      chatBox.style.display = 'none';
-    }
-  }
-
-  async function sendAIMessage() {
-    const input = document.getElementById('ai-user-input');
-    const messages = document.getElementById('ai-messages');
-    const text = input.value.trim();
-
-    if (!text) return;
-
-    const userMsg = document.createElement('div');
-    userMsg.style.cssText = "background: #007bff; color: white; padding: 8px 12px; border-radius: 10px; max-width: 85%; align-self: flex-end;";
-    userMsg.textContent = text;
-    messages.appendChild(userMsg);
-
-    input.value = '';
-    messages.scrollTop = messages.scrollHeight;
-
-    const loadingMsg = document.createElement('div');
-    loadingMsg.style.cssText = "background: #e9ecef; color: #666; padding: 8px 12px; border-radius: 10px; max-width: 85%; align-self: flex-start; font-style: italic;";
-    loadingMsg.textContent = "لە وەڵامدانەوەدایە...";
-    messages.appendChild(loadingMsg);
-    messages.scrollTop = messages.scrollHeight;
-
-    try {
-      const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${GEMINI_API_KEY}`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          contents: [{
-            parts: [{ text: "تۆ یاریدەدەری زیرەکی ماڵپەڕی (بانکی پۆلی ١٢)ی. وەڵامی کورت و یارمەتیدەر بدەرەوە بە کوردی بۆ قوتابیانی پۆلی ١٢:\n" + text }]
-          }]
-        })
-      });
-
-      const data = await response.json();
-      messages.removeChild(loadingMsg);
-
-      const botMsg = document.createElement('div');
-      botMsg.style.cssText = "background: #e9ecef; color: #333; padding: 8px 12px; border-radius: 10px; max-width: 85%; align-self: flex-start;";
-
-      if (data.candidates && data.candidates[0].content.parts[0].text) {
-        botMsg.textContent = data.candidates[0].content.parts[0].text;
-      } else {
-        botMsg.textContent = "ببوورە، هەڵەیەک لە وەڵامدانەوەدا ڕوویدا.";
-      }
-
-      messages.appendChild(botMsg);
-      messages.scrollTop = messages.scrollHeight;
-    } catch (error) {
-      messages.removeChild(loadingMsg);
-      const errorMsg = document.createElement('div');
-      errorMsg.style.cssText = "background: #f8d7da; color: #721c24; padding: 8px 12px; border-radius: 10px; max-width: 85%; align-self: flex-start;";
-      errorMsg.textContent = "کێشەیەک لە پەیوەندی دروستبوو. تکایە دواتر هەوڵبدەرەوە.";
-      messages.appendChild(errorMsg);
-      messages.scrollTop = messages.scrollHeight;
-    }
-  }
-        </script>
-    
 </body>
 </html>
